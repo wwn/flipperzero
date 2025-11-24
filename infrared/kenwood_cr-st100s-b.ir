@@ -1,0 +1,68 @@
+Filetype: IR signals file
+Version: 1
+# 
+name: Power
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 10 EF 00 00
+# 
+name: Vol_up
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 0F F0 00 00
+# 
+name: Vol_dn
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 14 EB 00 00
+# 
+name: Ch_up
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 02 FD 00 00
+# 
+name: Ch_dn
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 05 FA 00 00
+# 
+name: Mode
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 06 F9 00 00
+# 
+name: Menu
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 17 E8 00 00
+# 
+name: Left
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 40 BF 00 00
+# 
+name: Right
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 04 FB 00 00
+# 
+name: Up
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 12 ED 00 00
+# 
+name: Down
+type: parsed
+protocol: NECext
+address: 00 B8 00 00
+command: 1E E1 00 00
